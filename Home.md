@@ -7,7 +7,7 @@ The projet is planned in French, for moment. But I would adding English, later.
 ***
 ## Technical, development 
 * [Configuration for Symfony3 on PHP7](https://github.com/Jiizen/youtaite/wiki/Configuration-for-Symfony3-on-PHP7)
-* Mock-ups of different pages
+* [Mock-ups about the different pages](https://github.com/Jiizen/youtaite/wiki/Mock-ups-of-different-pages)
 * Database design
 * Links to dowmload my tools
 
